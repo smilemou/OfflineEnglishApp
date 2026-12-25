@@ -1,19 +1,14 @@
-<!-- ============================================================================
-     AndroidManifest.xml 權限設定 (不宣告 INTERNET 權限，確保 100% 純離線運作)
-     ============================================================================ -->
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://android.com">
 
-    <!-- 跟讀單元麥克風錄音權限 -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
-    <!-- 讀取本機 MP3 音檔權限 (Android 13+) -->
     <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
-    <!-- 讀取本機 MP3 音檔權限 (Android 12 以下) -->
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
 
     <application
         android:allowBackup="true"
         android:label="離線英文與多益特訓"
-        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
         <activity
             android:name=".MainActivity"
             android:exported="true">
