@@ -1,0 +1,113 @@
+[
+  {
+    "id": 101,
+    "part": 1,
+    "isListening": true,
+    "imageAssetName": "part1_office_meeting.png",
+    "contextText": "Look at the picture. (A) The participants are seated around a conference table. (B) A presenter is writing on a whiteboard. (C) The room is completely empty. (D) People are stacking chairs in the corner.",
+    "question": "Listen to the four statements and choose the one that best describes the picture.",
+    "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Part 1 照片描述題：畫面中與會者正圍坐在會議桌旁，故選 (A)。"
+  },
+  {
+    "id": 201,
+    "part": 2,
+    "isListening": true,
+    "imageAssetName": null,
+    "contextText": "When will the quarterly budget report be finalized? (A) In the main conference room. (B) By Friday afternoon at the latest. (C) Yes, the figures look accurate.",
+    "question": "Listen to the question and choose the best response.",
+    "options": [
+      "(A)",
+      "(B)",
+      "(C)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Part 2 應答問題：When 詢問時間，回答 By Friday afternoon（最遲週五下午）最為適切。"
+  },
+  {
+    "id": 301,
+    "part": 3,
+    "isListening": true,
+    "imageAssetName": null,
+    "contextText": "Man: Hi Sarah, did you manage to book the flight itinerary for the Tokyo conference? Woman: Not yet. The travel agency said the morning flight is fully booked, so I am checking an afternoon departure instead. Man: That works, as long as we arrive before the welcome reception at 7 PM.",
+    "question": "Why has the woman not booked the flight yet?",
+    "options": [
+      "(A) She is waiting for budget approval.",
+      "(B) The morning flight has no available seats.",
+      "(C) The conference schedule was changed.",
+      "(D) The travel agency is closed today."
+    ],
+    "correctIndex": 1,
+    "explanation": "Part 3 簡短對話：女士提到早班機已客滿（fully booked），因此正在改查下午班機。"
+  },
+  {
+    "id": 401,
+    "part": 4,
+    "isListening": true,
+    "imageAssetName": null,
+    "contextText": "Attention all factory personnel. Due to scheduled maintenance on the main assembly line this Thursday, all morning shift workers should report to Building B for safety compliance training at 8:30 AM. Regular production will resume on Friday morning.",
+    "question": "What are morning shift workers instructed to do on Thursday?",
+    "options": [
+      "(A) Take an unpaid day off",
+      "(B) Repair the main assembly line",
+      "(C) Attend a safety training session",
+      "(D) Inspect finished products in Building A"
+    ],
+    "correctIndex": 2,
+    "explanation": "Part 4 簡短獨白：廣播指示早班人員週四早上 8:30 到 B 棟參加安全合規訓練（safety compliance training）。"
+  },
+  {
+    "id": 501,
+    "part": 5,
+    "isListening": false,
+    "imageAssetName": null,
+    "contextText": "Incomplete Sentences",
+    "question": "To maximize efficiency, the department head decided to _______ additional funds to the software automation project.",
+    "options": [
+      "(A) allocate",
+      "(B) allocation",
+      "(C) allocated",
+      "(D) allocating"
+    ],
+    "correctIndex": 0,
+    "explanation": "Part 5 句子填空：decide to 後方需接原形動詞，故選 (A) allocate（分配、撥出）。"
+  },
+  {
+    "id": 601,
+    "part": 6,
+    "isListening": false,
+    "imageAssetName": null,
+    "contextText": "Internal Memo\nTo: All Staff\nFrom: Human Resources\nSubject: Updated Remote Work Policy\n\nEffective next month, employees may work from home up to two days per week. _______, all remote workers must remain reachable via the company messaging platform during core business hours.",
+    "question": "Select the best transition word to complete the memo.",
+    "options": [
+      "(A) However",
+      "(B) Otherwise",
+      "(C) For instance",
+      "(D) Previously"
+    ],
+    "correctIndex": 0,
+    "explanation": "Part 6 段落填空：前句說明允許每週最多兩天居家辦公，後句轉折強調核心工時仍須保持聯繫，故選 (A) However。"
+  },
+  {
+    "id": 701,
+    "part": 7,
+    "isListening": false,
+    "imageAssetName": null,
+    "contextText": "Document 1: E-mail\nFrom: David Chen <dchen@apexlogistics.com>\nTo: Customer Support <support@swiftprint.com>\nDate: October 12\nSubject: Order #88412\n\nWe received our shipment of 500 promotional brochures this morning. While the print quality is excellent, we noticed that 50 copies have misaligned margins. Since our trade show begins on October 16, could you rush a replacement batch by October 15?\n\nDocument 2: Return & Replacement Policy\nSwiftPrint guarantees 100% satisfaction. Defective items reported within 7 days of delivery qualify for free express replacement within 48 hours.",
+    "question": "Based on the policy, is Mr. Chen eligible for a free express replacement?",
+    "options": [
+      "(A) No, because the order was placed over a month ago.",
+      "(B) Yes, because he reported the defect on the day of delivery.",
+      "(C) No, because promotional brochures are excluded.",
+      "(D) Yes, provided he returns the entire shipment first."
+    ],
+    "correctIndex": 1,
+    "explanation": "Part 7 多篇閱讀：政策規定收貨 7 天內回報瑕疵可享 48 小時免費急件補寄，David 於收貨當天（this morning）即回報，符合資格。"
+  }
+]
